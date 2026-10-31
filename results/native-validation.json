@@ -1,0 +1,13 @@
+{
+  "manifestSHA256": "a166412ebbf2b5abe111d372892cd18eaeee9cfedab53336e72e83a0bfc4d3f6",
+  "tilesVerified": 1530,
+  "payloadBytes": 201563532,
+  "independentCells": 128,
+  "maximumAggregationDifferenceWtPercent": 1.0135935930577489e-06,
+  "maximumCoverageDifference": 1.287323386778283e-08,
+  "maximumQuantizationErrorWtPercent": 0.004998397827147727,
+  "equatorialSpacingM": 888.3794069575043,
+  "scope": "Numerical preparation, packaging and coordinate checks; not independent chemical validation.",
+  "figure": "Same display limits. Original-only coarse source; no gap predictions. Native 200 m source response is not recalibrated.",
+  "auditSHA256": "a1c781b95aae482ea4e16133c03c4021e0135489ce80dd8d91ebad769df61b40"
+}

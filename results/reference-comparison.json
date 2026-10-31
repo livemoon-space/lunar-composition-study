@@ -1,0 +1,511 @@
+{
+  "scope": "All longitudes \u00b7 65\u00b0 S\u201365\u00b0 N. Every requested WAC source row in this region is cached. Quantitative WAC 2\u201315 wt% only; identical overlapping cells for both maps.",
+  "referenceIsGroundTruth": false,
+  "spatialSupport": "Shared 0.25-degree point samples, not common-area means; source native resolutions differ.",
+  "wacReference": {
+    "paper": "https://doi.org/10.1016/j.icarus.2017.06.013",
+    "productPage": "https://data.lroc.im-ldi.com/lroc/view_rdr/WAC_TIO2",
+    "coverageCompleteGlobally": true,
+    "cachedRows": 2080,
+    "requestedRows": 2080,
+    "limitations": "Independent instrument, shared returned-soil calibration; below 2 wt% censored; anomalously high values above 15 excluded. Not a certified truth map."
+  },
+  "overlap": {
+    "Clementine": {
+      "samples": 99411,
+      "pearson": 0.8384028089940813,
+      "RMSDifferenceWtPercentPoints": 1.771310333327346,
+      "medianEstimateMinusReference": 0.12556886672973633,
+      "meanEstimateMinusReference": 0.1554240090615776,
+      "estimatesAbovePlotted18WtPercent": 3
+    },
+    "Kaguya": {
+      "samples": 99411,
+      "pearson": 0.5843001613022942,
+      "RMSDifferenceWtPercentPoints": 2.1509992081752554,
+      "medianEstimateMinusReference": -1.2332426309585571,
+      "meanEstimateMinusReference": -1.2709496507516904,
+      "estimatesAbovePlotted18WtPercent": 1
+    }
+  },
+  "byWacRange": {
+    "2\u20134": {
+      "Clementine": {
+        "samples": 51082,
+        "pearson": 0.4346509188488877,
+        "RMSDifferenceWtPercentPoints": 1.4810786598895689,
+        "medianEstimateMinusReference": -0.31291353702545166,
+        "meanEstimateMinusReference": -0.2649595564489659
+      },
+      "Kaguya": {
+        "samples": 51082,
+        "pearson": 0.26394749573704723,
+        "RMSDifferenceWtPercentPoints": 1.4212299328099645,
+        "medianEstimateMinusReference": -0.7237956523895264,
+        "meanEstimateMinusReference": -0.6468493084654076
+      }
+    },
+    "4\u20136": {
+      "Clementine": {
+        "samples": 26896,
+        "pearson": 0.40526961164673514,
+        "RMSDifferenceWtPercentPoints": 1.7250005894721678,
+        "medianEstimateMinusReference": 0.2737100124359131,
+        "meanEstimateMinusReference": 0.18262985059290632
+      },
+      "Kaguya": {
+        "samples": 26896,
+        "pearson": 0.2724323504062824,
+        "RMSDifferenceWtPercentPoints": 2.003258352578978,
+        "medianEstimateMinusReference": -1.3893117904663086,
+        "meanEstimateMinusReference": -1.2614748997868104
+      }
+    },
+    "6\u20138": {
+      "Clementine": {
+        "samples": 14876,
+        "pearson": 0.3940106296573477,
+        "RMSDifferenceWtPercentPoints": 2.0606670216773413,
+        "medianEstimateMinusReference": 0.8901309967041016,
+        "meanEstimateMinusReference": 0.87478971890414
+      },
+      "Kaguya": {
+        "samples": 14876,
+        "pearson": 0.08880861302201257,
+        "RMSDifferenceWtPercentPoints": 2.8965830382524214,
+        "medianEstimateMinusReference": -2.5092484951019287,
+        "meanEstimateMinusReference": -2.276059877644063
+      }
+    },
+    "8\u201310": {
+      "Clementine": {
+        "samples": 5790,
+        "pearson": 0.34626572087734353,
+        "RMSDifferenceWtPercentPoints": 2.7712008649224407,
+        "medianEstimateMinusReference": 1.815077304840088,
+        "meanEstimateMinusReference": 1.6565102597798296
+      },
+      "Kaguya": {
+        "samples": 5790,
+        "pearson": 0.04213944475302085,
+        "RMSDifferenceWtPercentPoints": 4.063267985269944,
+        "medianEstimateMinusReference": -3.8671324253082275,
+        "meanEstimateMinusReference": -3.6513200318193086
+      }
+    },
+    "10\u201315": {
+      "Clementine": {
+        "samples": 767,
+        "pearson": -0.2400317495205688,
+        "RMSDifferenceWtPercentPoints": 3.9861371274211823,
+        "medianEstimateMinusReference": 2.7127819061279297,
+        "meanEstimateMinusReference": 1.9151779703475351
+      },
+      "Kaguya": {
+        "samples": 767,
+        "pearson": -0.25353412878841924,
+        "RMSDifferenceWtPercentPoints": 6.088571212586872,
+        "medianEstimateMinusReference": -5.661195278167725,
+        "meanEstimateMinusReference": -5.70479886194708
+      }
+    }
+  },
+  "inputs": {
+    "clementine": "78f17a8a620934cc4a3cc770d4e655a829691c745ae3eb6b13223beed5909842",
+    "kaguya": "4c2e7756ed3c521ab47e84a445ea176407ecad5ccbbedb8ce2471d56e88807af",
+    "wac": "f32b90bb846d24bd8912daceff75f1f8e05c5660d27d1efddf5d49c48a78f4d6"
+  },
+  "byRegion": {
+    "Northern nearside": {
+      "Clementine": {
+        "samples": 65497,
+        "pearson": 0.8547399412323503,
+        "RMSDifferenceWtPercentPoints": 1.7356546895056604,
+        "medianEstimateMinusReference": 0.20563244819641113,
+        "meanEstimateMinusReference": 0.33296411823639044
+      },
+      "Kaguya": {
+        "samples": 65497,
+        "pearson": 0.6008703992364709,
+        "RMSDifferenceWtPercentPoints": 2.206049108140732,
+        "medianEstimateMinusReference": -1.28562331199646,
+        "meanEstimateMinusReference": -1.33907888070875
+      }
+    },
+    "Southern nearside": {
+      "Clementine": {
+        "samples": 23250,
+        "pearson": 0.8013886795452015,
+        "RMSDifferenceWtPercentPoints": 1.6616069307968595,
+        "medianEstimateMinusReference": 0.642471194267273,
+        "meanEstimateMinusReference": 0.517391874089036
+      },
+      "Kaguya": {
+        "samples": 23250,
+        "pearson": 0.4069874487210366,
+        "RMSDifferenceWtPercentPoints": 2.008836129490042,
+        "medianEstimateMinusReference": -0.7753379344940186,
+        "meanEstimateMinusReference": -0.9329985240515802
+      }
+    },
+    "Northern farside": {
+      "Clementine": {
+        "samples": 5455,
+        "pearson": 0.4732312392307156,
+        "RMSDifferenceWtPercentPoints": 2.4140441372790287,
+        "medianEstimateMinusReference": -1.989826261997223,
+        "meanEstimateMinusReference": -2.078890978445928
+      },
+      "Kaguya": {
+        "samples": 5455,
+        "pearson": 0.3436576314479107,
+        "RMSDifferenceWtPercentPoints": 2.2586070432750485,
+        "medianEstimateMinusReference": -1.714652180671692,
+        "meanEstimateMinusReference": -1.8221285247777466
+      }
+    },
+    "Southern farside": {
+      "Clementine": {
+        "samples": 5209,
+        "pearson": 0.5408565571176528,
+        "RMSDifferenceWtPercentPoints": 1.89040695046648,
+        "medianEstimateMinusReference": -1.3770219683647156,
+        "meanEstimateMinusReference": -1.3527175028711689
+      },
+      "Kaguya": {
+        "samples": 5209,
+        "pearson": 0.2740525228604575,
+        "RMSDifferenceWtPercentPoints": 1.9374073446599072,
+        "medianEstimateMinusReference": -1.304900050163269,
+        "meanEstimateMinusReference": -1.3455172766814067
+      }
+    }
+  },
+  "wacFigure": {
+    "png": {
+      "name": "wac-titanium-reference-comparison.png",
+      "SHA256": "8b21f5282fc7038affa977180b28b33bac49cc1f57d66f38774b568a35acf43a"
+    },
+    "svg": {
+      "name": "wac-titanium-reference-comparison.svg",
+      "SHA256": "be1e9c63616abeef1740be5d2bfac2e069b495efe3e28f228070efa2e670c063"
+    },
+    "pdf": {
+      "name": "wac-titanium-reference-comparison.pdf",
+      "SHA256": "e0e40e8d7b6a9e9c53aa510ec8a06fe7fc4adc6f7e865b9cf0bcf9e160cb3279"
+    }
+  },
+  "change6": {
+    "site": {
+      "name": "Chang'e-6",
+      "latitude": -41.6384,
+      "longitudeEast180": -153.9855,
+      "coordinateSource": "https://doi.org/10.34133/space.0301",
+      "frame": "LROC NAC coordinates"
+    },
+    "laboratorySoils": {
+      "paper": "https://doi.org/10.1093/nsr/nwae328",
+      "table": 2,
+      "samples": [
+        {
+          "id": "CE6C0000YJFM00102",
+          "FeO": 17.3,
+          "TiO2": 2.7
+        },
+        {
+          "id": "CE6C0000YJFM00103",
+          "FeO": 17.1,
+          "TiO2": 2.7
+        }
+      ],
+      "units": "wt%",
+      "referenceRangeIsNotAnUncertaintyEstimate": true,
+      "rockClastExcluded": "A subophitic basalt clast has FeO 22.0 and TiO2 5.08; bulk regolith is the appropriate comparison."
+    },
+    "chronologicalHoldout": "2024 sample return post-dates all three fixed map products; these returned soils were unavailable to their original calibrations.",
+    "boxMeans": {
+      "1000m": {
+        "clementine": {
+          "FeO": {
+            "validAreaFraction": 1.0,
+            "nativeCellsWithOverlap": 42,
+            "mean": 17.5442023728971
+          },
+          "TiO2": {
+            "validAreaFraction": 1.0,
+            "nativeCellsWithOverlap": 42,
+            "mean": 6.243008978732027
+          }
+        },
+        "kaguya": {
+          "FeO": {
+            "validAreaFraction": 1.0,
+            "nativeCellsWithOverlap": 414,
+            "mean": 18.84192565450909
+          },
+          "TiO2": {
+            "validAreaFraction": 1.0,
+            "nativeCellsWithOverlap": 414,
+            "mean": 3.8913565745477405
+          }
+        },
+        "wac": {
+          "TiO2": {
+            "validAreaFraction": 1.0,
+            "nativeCellsWithOverlap": 12,
+            "belowDetectionFractionOfValidArea": 0.0,
+            "mean": 6.695853049002855,
+            "censoringOnlyMeanBounds": [
+              6.695853049002855,
+              6.695853049002855
+            ]
+          }
+        }
+      },
+      "3000m": {
+        "clementine": {
+          "FeO": {
+            "validAreaFraction": 1.0,
+            "nativeCellsWithOverlap": 336,
+            "mean": 17.48936040743013
+          },
+          "TiO2": {
+            "validAreaFraction": 1.0,
+            "nativeCellsWithOverlap": 336,
+            "mean": 6.1410968005619715
+          }
+        },
+        "kaguya": {
+          "FeO": {
+            "validAreaFraction": 1.0,
+            "nativeCellsWithOverlap": 3588,
+            "mean": 18.92871703894746
+          },
+          "TiO2": {
+            "validAreaFraction": 1.0,
+            "nativeCellsWithOverlap": 3588,
+            "mean": 3.8298643919494313
+          }
+        },
+        "wac": {
+          "TiO2": {
+            "validAreaFraction": 1.0,
+            "nativeCellsWithOverlap": 99,
+            "belowDetectionFractionOfValidArea": 0.0,
+            "mean": 6.418511715753088,
+            "censoringOnlyMeanBounds": [
+              6.418511715753088,
+              6.418511715753088
+            ]
+          }
+        }
+      }
+    },
+    "nativeCentreCells": {
+      "clementine": {
+        "longitude": -153.98460000523403,
+        "latitude": -41.63940000141582,
+        "values": [
+          17.537254333496094,
+          5.297229290008545
+        ]
+      },
+      "kaguya": {
+        "longitude": -153.9853515625,
+        "latitude": -41.6376953125,
+        "values": [
+          19.01656723022461,
+          3.4038684368133545
+        ]
+      },
+      "wac": {
+        "longitude": -153.98026315806825,
+        "latitude": -41.63815789470178,
+        "values": [
+          7.906580924987793
+        ]
+      }
+    },
+    "sourceChunkSHA256": {
+      "clementine:0:19937": "48f4ef49d9dcaf2613c88f1cacf5bb8716973e395d0f2aa916d389ce3f671941",
+      "clementine:0:19938": "7a68c4a52df8aebd4017fe93accd0a1de6825754926db9a6f12b67320b5c518b",
+      "clementine:0:19939": "194098c75ea6266bb777be979d442aadd3c574aa2c68e01cb2858fe696eb1b10",
+      "clementine:0:19940": "cd7371aeb13cd5def01cfd805fd810067aada8e81b5a19b79c8395a9c8f8d50a",
+      "clementine:0:19941": "81748411ebe43ae907823878a26ec8364dc54db66189beae2f0df014e5d2a638",
+      "clementine:0:19942": "15f549a2e80bc6afa5dfece6f055db2e4bbc5d5fb1fa3dd3a3f63f74f2eb5ee4",
+      "clementine:0:19943": "2e89fcb4bc71178c6376bac9b163c88197689f24fd6ccc126f8692cc503e245d",
+      "clementine:0:19944": "37d326db4b94a411ec9160253efe63c02864611b4650f46e7daaaea37aece4e8",
+      "clementine:0:19945": "6187d6476a6e0f4751d9cfaafd3b8dc940fc1dcde57c24269e5fbb488f2e018c",
+      "clementine:0:19946": "96c5962a904a111c448b234fd23e233d240dd2919df3b7fbf3c22fe77fa6d17d",
+      "clementine:0:19947": "9d7f75899e6fa651752fbc2bb929723ff1ac15ab64e3595f0e3481dbdd79df9f",
+      "clementine:0:19948": "c636dfcf55fac630b0fb41451c104a66f35c608953f71329d710dc7cffe1d8d9",
+      "clementine:0:19949": "af551d69844f63b558d168ea75181c4b4644a3f2910dc16a97f308101416e370",
+      "clementine:0:19950": "1485d4c439ca4c545013da4f03dccbe81a54a318ed17a640e94eed495a6939a8",
+      "clementine:0:19951": "0ecdd50f108ace320e407f0960b15246c92dfc4f2f8345f78fcb028fbf9fab8b",
+      "clementine:0:19952": "fc7bad94a37195b547df73071a333263a1e7e6ac16e7dbfc66b93a88c31ad080",
+      "clementine:1:19937": "d927fd15d13658a49f8d1ce67af3f9225edb7212a257f2dcfa450781b06d2ccc",
+      "clementine:1:19938": "7ee23d5f5d67ecf0c19dc4e915f686815ad3850fe6d84e3dbef2a30a223a7dd2",
+      "clementine:1:19939": "108b2cb770dafe0b06aadd96ff786885f252402c3c2a0cc4ad1922a028e118b3",
+      "clementine:1:19940": "f2fceec0c831c0f4539859610312e49a67cb6b001644861e77b5b735be0ef5cc",
+      "clementine:1:19941": "264319959eee0cabfd5b914738c2e9315184352c9e7250b31af6145ca7a58b5c",
+      "clementine:1:19942": "d806dc06ad9a68c9e83a3050b38ed0be470e8d7e569a67654d77c70563f57024",
+      "clementine:1:19943": "c8b45786fd35d44b02f3eae404b4dd3e027c73f5033e03a5946a1e0911aa1ca3",
+      "clementine:1:19944": "e998d5cb0f6abd3852d02269d127b2752601e5873be2752e259f274564bc450e",
+      "clementine:1:19945": "0daa3865121b3be5f529281415745a690747ffc1ee8025ff85da5917f32f57f7",
+      "clementine:1:19946": "3fa9df4e9b6af72e7b294338e6d49c60d13a6df7cb446dfdf75349ef09e08b86",
+      "clementine:1:19947": "a192be847a7ab8cc0fa9d49947160253bacac6c18db106b152a63f1821827e39",
+      "clementine:1:19948": "49faaa9d9faa71d6b6047173129dcf425172d6b2cda40de2fe501ba82866ac74",
+      "clementine:1:19949": "0fd7acacaae10a094a440c5119d2089779a3874028ab821b96a40adaa9c198a5",
+      "clementine:1:19950": "ffce00d1dd5f53698a3152b6a728f6cd1cc89053bd5e3e640771100ac45db1b4",
+      "clementine:1:19951": "df4976205f6a9e492311a1d041d38363d18232884551ea7348df7e0a3aea4407",
+      "clementine:1:19952": "3523e886cad92e440718b994723170c73f4ed7e4bbe4fd941d5d1481b43f5bad",
+      "clementine:3:19937": "2ec1fe7177fb2237060617cd125a799462f69456e86cfb70f457b093718107ba",
+      "clementine:3:19938": "40cebc774b5706ccd3f15bad51b4bb45a61e35a1800e9c069eaa459b380a7618",
+      "clementine:3:19939": "35632d8d122de09158708fbef78f7947ad5b685acaaf5a91865bff3dcb984571",
+      "clementine:3:19940": "3a853b10285b203386cd19a54b4d273f4f91a6387e1008693713d16737495b96",
+      "clementine:3:19941": "cb77d05dfbf042f22acb60c2e0cdf98c9da93db0b143bb1b18b96f292e2a05f7",
+      "clementine:3:19942": "b03ae46e329e2ea46e950df22e2d33bc4ff68afae0304ec7b5b3a8b9eebd3d53",
+      "clementine:3:19943": "c215d3687b9b6a8fdb8d32297fb6156c882bf0a6198f3d5bc250a66a7c5f5c79",
+      "clementine:3:19944": "e5106daf0ea618f2cf9ffb50f5671a0d12d326d079697e4ece5cfdbbfe5087b1",
+      "clementine:3:19945": "f50577b7de8de48c478bfc478badcf152cffd90ec841004163e857824e5190c9",
+      "clementine:3:19946": "8dd6d7d9788152c5e340346e76c769cf9bb2739444afed6ac27aea7ea89175d3",
+      "clementine:3:19947": "1c2a2a7efaf4bbb15487432f5d808261af88bf39ffa9c9da8fc6229745b7791c",
+      "clementine:3:19948": "979482e70e4930ddf0a958f1adb2e5e6d58038e170a154eb43b157e404d79c84",
+      "clementine:3:19949": "0983ab85be77f38868229713904ff90d532ab6603aab3c07eaded09ba8e16653",
+      "clementine:3:19950": "3970d12526f5e766e4f447f99c4b0d82c40840b7c153c4e46c017fe611f68b01",
+      "clementine:3:19951": "1aa0692c88081779d03bc12b4a2de90c5545acebd3be58ec5dd107aff3f3b071",
+      "clementine:3:19952": "398e6f6dcbabe80392a26babe9ea497d73b24c03876e194f053ad008c509d7ac",
+      "kaguya:feo:54573:13285:13353": "851fbc4efa5b1e13632da75abf80c858ce375da2b1586318ffeaebdeee4199bf",
+      "kaguya:feo:54574:13285:13353": "b67cb436631c4a7292278a9f88814484ed9c15557edb9be7c8234f6890fe950f",
+      "kaguya:feo:54575:13285:13353": "d3c6fffcb2388b15c3caddb8cc923167628ea2a4c651e30ee25fa721e6faac0a",
+      "kaguya:feo:54576:13285:13353": "78d7024a6f0a1ef10acf27b0a49501d8a8b5761c5a96407b8e5ff1b3fa68afc9",
+      "kaguya:feo:54577:13285:13353": "39875d8584c2c557290c7a97aca8368b3cf6b8a633b9a0a7158ad30ff6236577",
+      "kaguya:feo:54578:13285:13353": "365a06493e7e039254f5a99d1a1c20946f963a42158f91720f8a23d8e3750d1f",
+      "kaguya:feo:54579:13285:13353": "f1e398fde1b4d38cbf561d04ad405e019cba93a58b04899098300766db00c0eb",
+      "kaguya:feo:54580:13285:13353": "034cdc7ca02bbb137b9ec67eaa44767e6f77fd2c754de095ad3483256b83dd85",
+      "kaguya:feo:54581:13285:13353": "2a8b019f1809cbf7244e8495a019ec780280120394b5f2809e0230cd502b0ac5",
+      "kaguya:feo:54582:13285:13353": "7e48d74ef1d4663f71fe3729b7094297f232b2653b4a7ee67f27f13cf03f138d",
+      "kaguya:feo:54583:13285:13353": "3d8e2ed283a647b5e567c59edd279a2189fc98371e9ddf894fd3074449552b93",
+      "kaguya:feo:54584:13285:13353": "7bb1ece38cf078cdf1853b76fbf2f792e56e96db6ab799f66dda70a79b1f3782",
+      "kaguya:feo:54585:13285:13353": "2ea168fb20963324f55e32b7446a8e2bb58a5f7cbb758ae77c18d73cefe17f15",
+      "kaguya:feo:54586:13285:13353": "bea44d9cbf8ef4d7435c397cd535ae66694f41d62a9ddd629f5ea3149fb8536a",
+      "kaguya:feo:54587:13285:13353": "fe62417f8d57cb22495f601c2e12c377b35f40b9e26835aae1ae8d91800d099c",
+      "kaguya:feo:54588:13285:13353": "ad9815af09479b84e976d9b3f5709cecad423a098df1cc2ae1a405b4f64e4e81",
+      "kaguya:feo:54589:13285:13353": "46107124817c19591e50d827acae6d9ff40f0200086c11394958e62401b57bde",
+      "kaguya:feo:54590:13285:13353": "0ffd75fb30422aaf628a675168baec937bc2fe6610c30da697be3c183b96f2a9",
+      "kaguya:feo:54591:13285:13353": "7c715aab1f4df2502d5ded298098ef2417c9eeec6b234864b447041a0244fc44",
+      "kaguya:feo:54592:13285:13353": "27d288e83fc406a35e360ea30c8c35744ab8de1dc162a87c1fc0c7d473167693",
+      "kaguya:feo:54593:13285:13353": "88772b5eabc7c5c001581c8fd97a9458db2600c155b2e7ecf388b7dac5cae756",
+      "kaguya:feo:54594:13285:13353": "50963a311c6b6501818bf60ced359156d5746a4658858912423b636cea12f8ab",
+      "kaguya:feo:54595:13285:13353": "31745da0a24e25e17068a3f12b891db95f7ea30fe26b630e7cecbc8bdeb86e46",
+      "kaguya:feo:54596:13285:13353": "a70679f319e217315bf7ad9419b62a5fa53e7194daba521902de9f42227be8e4",
+      "kaguya:feo:54597:13285:13353": "f6f100e109cb161e1ae32f4e57ec10a09630418a9340a23b813a2cfa32aeeac3",
+      "kaguya:feo:54598:13285:13353": "f143908f2d2ff167d6bd5308c42eab6899237e28581d385a8e3bfecdbc548b0d",
+      "kaguya:feo:54599:13285:13353": "8631f40e20c4114d875cce830cb8669db388e6cf49978aa766894956d7188a6b",
+      "kaguya:feo:54600:13285:13353": "685600c85a8fc23454586f2735680b2d75fbe00853a8d26be4c5275b0c2a183b",
+      "kaguya:feo:54601:13285:13353": "4ca19e5e34dbc511a62a22cc0d50b46d807143b69a356b0bd7d63029cfb405bc",
+      "kaguya:feo:54602:13285:13353": "499844f2e249b74cfd5af7d15b27374a97b659d5e520db28c8cec017b8902923",
+      "kaguya:feo:54603:13285:13353": "55c8ff70582df76b7c57356032c112e167ca303b635cdc1df0fdcd0dcabfbdba",
+      "kaguya:feo:54604:13285:13353": "3b347d8b5e4c3c53b1df72e21e805edbdd8f6b68c3cbd718f65bdd3f7911ba0a",
+      "kaguya:feo:54605:13285:13353": "6dd78a160a65fc2f8879c2036b689ecb1c967f17c9d265edc1963c4979f4e3ed",
+      "kaguya:feo:54606:13285:13353": "864c43e0640c9c3c5c3c1b15748fa895d617519631022b2111f4da6356f6f941",
+      "kaguya:feo:54607:13285:13353": "122da0f8ae48d0ee38780a892edce70dc6ea246e71b6fa8918adb977a525436b",
+      "kaguya:feo:54608:13285:13353": "466ee7377f1334e008bf6195aa3b9c47f633bd4eb4f658e07059dcde441df051",
+      "kaguya:feo:54609:13285:13353": "25e9fbcffab155105895943ce73a8ec960236caaa4c83060db8334a950f080ec",
+      "kaguya:feo:54610:13285:13353": "38f11c3135f0cb4c7ff6ac25c17f31c081f893fb772c803b74f7b2a610762c4d",
+      "kaguya:feo:54611:13285:13353": "cf02353b3dc29766b547d0cf9b9ce178e993afe6d52d44e5c2d41afd8c12970c",
+      "kaguya:feo:54612:13285:13353": "954f5a7f334b6b45548f209faf2b0003a642b1001d50968f3d16ebfe33613c00",
+      "kaguya:feo:54613:13285:13353": "ced203f27ec52ba691d27344abb18db023918abecf1bbda1c85958a14b76e337",
+      "kaguya:feo:54614:13285:13353": "6f164d133eb3884ffafd19617bdc534b24beafb621195477a02b02d25b7ab9d9",
+      "kaguya:feo:54615:13285:13353": "39ad3dfb820b592cf6e9d62daa368aaa44e4eebad04107782b0e3c15dcee34d7",
+      "kaguya:feo:54616:13285:13353": "ddc96c20c4f98df13291c71932bea8aadb08daa6f6a14f022dcecd2951878a12",
+      "kaguya:feo:54617:13285:13353": "586795573dfb4d1adf2474aa838af89a17b39adfbcfd4ae5631942ba7bfea779",
+      "kaguya:feo:54618:13285:13353": "1966028c0faf5957e53ed9b8ecd43a85a711067eb993aaccd48d4565278e4a78",
+      "kaguya:feo:54619:13285:13353": "c98b30349898b2938bcf5a67c4eaa3deb866ca2998b7229333ddb80cf555a983",
+      "kaguya:feo:54620:13285:13353": "2eff80a83f3834855750998d525d4325b127865883ac26ed871c34b93c9e0bcc",
+      "kaguya:feo:54621:13285:13353": "f28b7d0336cb51a20f65c854fdad37425bb9a1e97684b01fce9a12b4c37f7c17",
+      "kaguya:feo:54622:13285:13353": "8f23d44904b32d12c8881bf0c8bbf1acbbe099f839d4ff9c51596ef5eed38841",
+      "kaguya:feo:54623:13285:13353": "e4a8fe5bc4db04a9e9978d050efe6cf2653e6a95c2c2b3bdb9cd486a76d99d6c",
+      "kaguya:feo:54624:13285:13353": "17bbf86b04e4f73e9db84286594f6920fba2c3652dda2f8c2b7fe7ff22ec12de",
+      "kaguya:tio2:54573:13285:13353": "93f8587c6d50abe88fea6e7317c1ee3808783afbd6eddffc5865add6ce1f8497",
+      "kaguya:tio2:54574:13285:13353": "c51c84141d34d09cee6bc4a8148bfe29b67cd1bf78958d618dcdcd8fd56f0265",
+      "kaguya:tio2:54575:13285:13353": "cd4f955661ed5a13a4ae1ab49186f7fd2153dbb968cf31bd71f572eb8130058c",
+      "kaguya:tio2:54576:13285:13353": "5ad8f7874a7381d8edfd1ff508b9dbd5b7464cdba6df1986e05d62efb04a1bd6",
+      "kaguya:tio2:54577:13285:13353": "c43b6e1eef7dac3bfe9d9e2ba08537d1fb9f2e5ccd7c5d9d97e2bd0f459be3b6",
+      "kaguya:tio2:54578:13285:13353": "1273c051bdac00533a7ef60ac69311a2271cb0cd719057c5fa99101e29406641",
+      "kaguya:tio2:54579:13285:13353": "9adb9838fae4d868f79c2813fe978abf51c80fc909d91e2ca3c671a56b1e886b",
+      "kaguya:tio2:54580:13285:13353": "df2d39d2b4c41b9beb2681ef51e20781bbfa78301d156ae8a56f3d5061a342fd",
+      "kaguya:tio2:54581:13285:13353": "c87414799a255df9ae4db97ed4544c4b44e46d6eeff9092d3f81a32b026c4759",
+      "kaguya:tio2:54582:13285:13353": "5c29070e6c5412dbf0c374e8a208312e12a3e988d3ea0e89af00800487e149f5",
+      "kaguya:tio2:54583:13285:13353": "8fb8f1059a098176ed699770869564666b6b96f2b0fd9a8e4199b5153a8f3dc2",
+      "kaguya:tio2:54584:13285:13353": "f4547c09b2f7e09f30ae9c2d5778beb826982ced548977b3eb2b71f465952b51",
+      "kaguya:tio2:54585:13285:13353": "c496f469a5fced0e6bf7db59e021d2092596e587be4463a37a59a911874f771e",
+      "kaguya:tio2:54586:13285:13353": "61396476aeaf4b594a274e42a9cbf7befa8749b89c76eced2ec1cc0fb761fdda",
+      "kaguya:tio2:54587:13285:13353": "4ab465083f5f7b63061a2526cfa91b9295b7a58774aaf709cb20b525f1e727ef",
+      "kaguya:tio2:54588:13285:13353": "246732aed30a9d5a7641bad6cc3568bcf0a6be77a957aab8fe8b8aab0ddd0a6b",
+      "kaguya:tio2:54589:13285:13353": "f08fbaf25e6bdb4b8156a0b970f7b1a92895eb5355da4d02fd356cb5bd872de7",
+      "kaguya:tio2:54590:13285:13353": "3a2e1992d83d13b575765445becc11fba52b3e04fd63f3d52a38392f22652879",
+      "kaguya:tio2:54591:13285:13353": "755f9e72c98a49c548457f77a5d733a501a82574e3bfa558d95871e1b98606db",
+      "kaguya:tio2:54592:13285:13353": "7164816f334ee45c912d5bdcb07ba5ade714688d1b3f5e1da2eeea599c963527",
+      "kaguya:tio2:54593:13285:13353": "33002f07b8dc36b5c0ec1e911bdc069eed207f24ce6b66fff600f0eb311afa4f",
+      "kaguya:tio2:54594:13285:13353": "07687b2db875671341748e5c7e68aed65534859fae41bf32e69045571ed99a92",
+      "kaguya:tio2:54595:13285:13353": "114e0b838633788ccd6969e7167fa7f06732649c302cb0ef08ed282158ded84a",
+      "kaguya:tio2:54596:13285:13353": "ac4583eb703ddfa4f52c821931f6d3f5c3d79a1dd3515d4298145420817c87bd",
+      "kaguya:tio2:54597:13285:13353": "dbe5713a7a122cf15e648fe4d910b1e100306585b542631244772a94304ea9dc",
+      "kaguya:tio2:54598:13285:13353": "dc5ca43f400bac75ee08a5e067a0eb7a59b6d69411d6501edb0cc155909c2c03",
+      "kaguya:tio2:54599:13285:13353": "9cceb16cdaf922da80f75bb9090f601ee3cbc4a1bce2995ece06a825940815cf",
+      "kaguya:tio2:54600:13285:13353": "294c8905f89f8a81037bef6557d712ccd9be35cc616b65426533a5e258cdc4e6",
+      "kaguya:tio2:54601:13285:13353": "1efa17a764224b572678252dc27e04066d097ce36624f4649a2d2259d6aa7772",
+      "kaguya:tio2:54602:13285:13353": "191dd6686ffac6d84e2ab028e6b6f1da42b50bbae1c0d9ff003cd82f75e77932",
+      "kaguya:tio2:54603:13285:13353": "3a0abcccc8a6dc110768d80df4abb79d84d32e5093b32536e61dd3cd0fee711e",
+      "kaguya:tio2:54604:13285:13353": "f3a7878247fd1a430d2fba686857fa6e695a526cc99e7e4d17c51f4efa1e6ef7",
+      "kaguya:tio2:54605:13285:13353": "9db41eea513b7c2e0c8c62f1098bc8c4fc79db9901edc47fa8959e6bc7b4530a",
+      "kaguya:tio2:54606:13285:13353": "c242d0eebf10b1cde0d220b07258923011a89c26f59187c049dbf106cc29e69e",
+      "kaguya:tio2:54607:13285:13353": "fdefe6d70fccedd195b10aa5bcf1fc51ee1e57c6a2e814dd729c515af7cee966",
+      "kaguya:tio2:54608:13285:13353": "6a446d302f22f64a9dd20f445c3eed65bb114c62deb5dfee96a42d3f1553ca2a",
+      "kaguya:tio2:54609:13285:13353": "3776328a1b807e2c1ca44d5067e670345966bb15365ec19142ee177cd905f1cc",
+      "kaguya:tio2:54610:13285:13353": "dd115c639ad245f0307dc6ef53838b75e3510cf31e136dee5c3d28121d494713",
+      "kaguya:tio2:54611:13285:13353": "94e8990d9c5755fe0a723ffd10e6067a946cd1444b739f490ea52730c9be2b87",
+      "kaguya:tio2:54612:13285:13353": "fbef9fd92d077165dba7494576009d6cafd35b2057736389505f7fa60158658b",
+      "kaguya:tio2:54613:13285:13353": "ad7fac13c61016434dcdfd5bcac3975d1938d67f4c86c4a9f07c6cc8f1c7d699",
+      "kaguya:tio2:54614:13285:13353": "2b5f0feae749630d6a04ce38213c63b05856a0503ab40ebc7c0d41129d7de87e",
+      "kaguya:tio2:54615:13285:13353": "9ee101cb763bfc036358a263fd370da849b002ff7a362baeec19799a02286c5e",
+      "kaguya:tio2:54616:13285:13353": "8b10149614405991557d2854c88239a85fef9fcc0f0eb0ef3b5a8f2cc8f265ff",
+      "kaguya:tio2:54617:13285:13353": "74cc27aad7d6c1d3379541eb7492a08625cf01a54df3e19a5b14ab2c986f364d",
+      "kaguya:tio2:54618:13285:13353": "64c99a2d76318f649b44868fdcaf8e965e12e0a381c1207b6ce892f190565583",
+      "kaguya:tio2:54619:13285:13353": "36dc2bd1f78707a9681f280213187f31d74c9bb4599079a8cb73b0d94ce2632c",
+      "kaguya:tio2:54620:13285:13353": "60053a0b593daf9b4dfe501682c91561a669653a178cf40ead876637dc5ee7dd",
+      "kaguya:tio2:54621:13285:13353": "f6dd0436b677152c6ef80ea553e802623042aa81b3d3a0d2d02aabf9221dadd0",
+      "kaguya:tio2:54622:13285:13353": "054e770a8e06eb050372db9c3633e5a99629ddb0f2fbeadd3dbc8446844ef352",
+      "kaguya:tio2:54623:13285:13353": "9e6c960ca981bdbcd19630704b9ca72b8908ba19d7f95976e91bd89943b6a870",
+      "kaguya:tio2:54624:13285:13353": "e527eef2b5ab51a176a2aedff05ee1a64f6f1c966a038de9951b6dfe8ed21b7d",
+      "wac:3159:1971:1983": "fe7548b9941057163cb2dc76aacafbb20940be0c1e955704eae967219b2b5fe5",
+      "wac:3160:1971:1983": "0e37e139edc3b10d715ac472337d36359c378854f11f04b9e6b3dde5b8581040",
+      "wac:3161:1971:1983": "b1bb61682eda33a7b5e85e4312b260ad9a5921e2fd4a6de58182f476867ac917",
+      "wac:3162:1971:1983": "b15a5a1c2b9b5ce01287db8a3427311b2886c9330b486c1097700bb1c06d531a",
+      "wac:3163:1971:1983": "97adb473e87bb698600b871a15eab05aeeb766198eed8b44a9deecd6623acd5e",
+      "wac:3164:1971:1983": "f2ad9a6f91f2dda59d8dcdbc4bc2948560a5de9a11090558c54a354b9e4fc8f6",
+      "wac:3165:1971:1983": "bea254a02c20ad7d260446ab812713478dd6c1d6d5be9af48ace13936b222253",
+      "wac:3166:1971:1983": "0decf74a242db8df4713500fef0368ec14263b51ea896b04ad9295dc871d7a55",
+      "wac:3167:1971:1983": "d7a7a15df60053a1eb935e5e412a38c73a6302fbb0b5e50becb1f2e0681c25cd",
+      "wac:3168:1971:1983": "a26cfd2a1a2889977a449c8f7163b84b0f4e16fc235bba772135531ed72f3a25",
+      "wac:3169:1971:1983": "33d8248beeafb4aa42ee32784552af31ce887764aee6faf9b7f380441a863f91"
+    },
+    "limits": "One site; orbital pixels and kilometre boxes differ from sampled soil support. Clementine ULCN2005 local registration differs from LROC. Idealized local geographic boxes use cosine(latitude) to approximate equal ground widths. Missing-area fractions and WAC censoring are reported; no regression or merging."
+  },
+  "change6Figure": {
+    "png": {
+      "name": "change6-soil-reference-comparison.png",
+      "SHA256": "daedf698cef1c4e0aeb527563aa73e12e1fd95a328dfb89074dea98b63408cbd"
+    },
+    "svg": {
+      "name": "change6-soil-reference-comparison.svg",
+      "SHA256": "d172c17e9a141cea594f9bdcb5ad484d0cd117b5269a87d344e002989457ff64"
+    },
+    "pdf": {
+      "name": "change6-soil-reference-comparison.pdf",
+      "SHA256": "046760abe28d2fc4883d4f65aa9b22b49cbd9b6960c65a43956fd9cd279f0430"
+    }
+  },
+  "conclusion": "Clementine TiO2 has the lower RMS difference from WAC in this quantitative comparison domain, while Kaguya TiO2 is closer to Chang\u2019e-6 soil at the tested 1/3 km footprints. Clementine FeO is closer at that site. No single globally preferred source or transferable correction is established."
+}

@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "snapshot": "2026-10-30",
+  "scope": "Curated research report, benchmark data and current Atlas 2D map exports",
+  "files": {
+    ".gitignore": {
+      "bytes": 42,
+      "SHA256": "ae20ace3ed0de68467d743c57c728d9bc3f651b0c72f7ca356f8e05504aaa83d"
+    },
+    "README.md": {
+      "bytes": 4310,
+      "SHA256": "69e05fef5cf1e89c94f78dde1dedbc80a60e1745149fc928aa48f048033e1d5b"
+    },
+    "THIRD_PARTY_NOTICES.md": {
+      "bytes": 3636,
+      "SHA256": "f77321c8dd67bcab3ee5c849b7459b92b2cdea5bcebba1a9a9b5b40b96c8e8bc"
+    },
+    "data/native-manifest.json": {
+      "bytes": 431857,
+      "SHA256": "a166412ebbf2b5abe111d372892cd18eaeee9cfedab53336e72e83a0bfc4d3f6"
+    },
+    "data/study-metadata.json": {
+      "bytes": 501435,
+      "SHA256": "cfdda4f87c7c01de68d1f552547dfb4d112da1b79f10e5bbed364b1a2c35a03a"
+    },
+    "data/study.npz": {
+      "bytes": 22788727,
+      "SHA256": "cd340c5b5a90870948f6edbb5617d6091f763dc2d983b515444a1edf4a24d506"
+    },
+    "docs/REPRODUCIBILITY.md": {
+      "bytes": 6547,
+      "SHA256": "208e8dd685e1ad064442b2edc1d6334908a8cbf84fc898d71cadb9b7a593be08"
+    },
+    "docs/TECHNICAL_REPORT.md": {
+      "bytes": 16057,
+      "SHA256": "965a08faae59d6feccebcce33e9375a72c7953d69604429a64ec0dce900165c2"
+    },
+    "maps/bivariate-equirectangular.png": {
+      "bytes": 7183590,
+      "SHA256": "86cba2000991b2c3590febbe5262486f02a43f09e324a32159f9524ee3f77d26"
+    },
+    "maps/bivariate-plate.pdf": {
+      "bytes": 503132,
+      "SHA256": "ae1df449d2b3412caeb8d005c349eddc412c73710730ad466c13639f4d696b59"
+    },
+    "maps/bivariate-plate.png": {
+      "bytes": 972456,
+      "SHA256": "cb67901e33e22faa3cd7c4e6eddbb380a8267e831e0a0a14648b7462ec6e77e4"
+    },
+    "maps/feo-equirectangular.png": {
+      "bytes": 69737332,
+      "SHA256": "ebb803fd9379acb7644342fbdf51e911837a0b4a54231c7a2ade73e77146574e"
+    },
+    "maps/feo-plate.pdf": {
+      "bytes": 5601257,
+      "SHA256": "c39848b377e8c0b72de4802df012ee4b4bd3b3956a8ee2866930d9a89b7256a6"
+    },
+    "maps/feo-plate.png": {
+      "bytes": 4696753,
+      "SHA256": "d7eb7ce599290cac1e74ab5239d351cfffab9a449f0c4287396b872884cb49c0"
+    },
+    "maps/map-metadata.json": {
+      "bytes": 1185,
+      "SHA256": "2eb37abd83d7b524cd27a94224d78c8b55f3724464fda6dfd34a4cf56b728f27"
+    },
+    "maps/provenance-plate.pdf": {
+      "bytes": 127133,
+      "SHA256": "429b5e3ec5c92452bce6004e767ada30a4d5ccc10a4e227f24442d67f6a9d46c"
+    },
+    "maps/provenance-plate.png": {
+      "bytes": 417841,
+      "SHA256": "30a6ebcf8eaf47df0270b5a133d397564627c6d31839e63d6d437a70e814aa4e"
+    },
+    "maps/tio2-equirectangular.png": {
+      "bytes": 60519178,
+      "SHA256": "8951aa6e6f502632e809bd19caffb282d85285c049204c019069623cf885eac6"
+    },
+    "maps/tio2-plate.pdf": {
+      "bytes": 4572788,
+      "SHA256": "a02c0a9ed537f21f1c4b288f4aed056f48a85d13aaacdfa4780059e9dc1ef73c"
+    },
+    "maps/tio2-plate.png": {
+      "bytes": 3917174,
+      "SHA256": "338b31553c87e196f71a5ea493b3f6096e3ab862e17e015ceef2ae02dbe8c59b"
+    },
+    "requirements.txt": {
+      "bytes": 47,
+      "SHA256": "0672e78258c4c7a0b5c9ff98bcfc2a1f010bbf7687a0113c537c6ae012ee5c32"
+    },
+    "results/change6-soil-reference-comparison.png": {
+      "bytes": 113223,
+      "SHA256": "daedf698cef1c4e0aeb527563aa73e12e1fd95a328dfb89074dea98b63408cbd"
+    },
+    "results/fusion-gap-example.png": {
+      "bytes": 160227,
+      "SHA256": "208be1304f303d67f2e6f91c7049ddc5a0b68bfaf68037efe0a0a2ea1f4aaa27"
+    },
+    "results/fusion-gap-predictions.npz": {
+      "bytes": 1212981,
+      "SHA256": "a01bd811bf6863fc8f43a01b8c3242f871a7972f0f75d498d8950045609d3542"
+    },
+    "results/fusion-regional-benefit.png": {
+      "bytes": 157618,
+      "SHA256": "19bafd0dd7488b6e0c38976c01f24392ced4eb34e5f9ccb660c77670db4a7537"
+    },
+    "results/fusion-validation.json": {
+      "bytes": 340848,
+      "SHA256": "a6a7141217874788d831206d9ae49859d6253b582ef8bdea7491ec929a2e20ef"
+    },
+    "results/fusion-validation.png": {
+      "bytes": 174249,
+      "SHA256": "17211414c96772080dc5b26c29b3005d1669e3d2ca6ba7c780092179f76af891"
+    },
+    "results/native-validation.json": {
+      "bytes": 724,
+      "SHA256": "59ea3fd720e21e29556f7e0f1b1872d0a42b61559e252eb380a72fdd5722616b"
+    },
+    "results/reference-comparison.json": {
+      "bytes": 28893,
+      "SHA256": "ae5902b022c8fc0b37a1bf732c75034a6289464e1a5c689971fada714819f296"
+    },
+    "results/sampling-fixtures.json": {
+      "bytes": 25854,
+      "SHA256": "98bf44f2c3e3c6a8ee34a8ff8975fd2eb6ff2106558282776d557db65215c770"
+    },
+    "results/wac-titanium-reference-comparison.png": {
+      "bytes": 587951,
+      "SHA256": "8b21f5282fc7038affa977180b28b33bac49cc1f57d66f38774b568a35acf43a"
+    },
+    "scripts/audit_abundance_fusion.py": {
+      "bytes": 21677,
+      "SHA256": "f603eb45abb74d4aaa58c7cc0d3c60ef97eb6176bae0e7bc74deeda8ed06a283"
+    },
+    "scripts/build_maps.py": {
+      "bytes": 14568,
+      "SHA256": "3f7ef15a785293ead7ec764ec19154654600e1584b66cab8faf899f396b9801a"
+    },
+    "scripts/reproduce_benchmark.py": {
+      "bytes": 1386,
+      "SHA256": "e070bcd4f04b40067df31bcbbace56146fcd0f4620a889b920147b2e0ed840f5"
+    },
+    "scripts/test_abundance_fusion.py": {
+      "bytes": 2638,
+      "SHA256": "835c7903c029941637197c58b08c32007111def4c382714b7dde483087b47796"
+    },
+    "scripts/test_maps.py": {
+      "bytes": 2523,
+      "SHA256": "470424c50147838e5018f0d8b4ad27c691cae6d07878131ae16fe0ea5c8c13a3"
+    },
+    "scripts/verify_bundle.py": {
+      "bytes": 4899,
+      "SHA256": "474bd924550df1a7c3c40d0cebec573516edcee2426a74b3f3e6a776c7b15aa8"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "nativeManifestSHA256": "a166412ebbf2b5abe111d372892cd18eaeee9cfedab53336e72e83a0bfc4d3f6",
+  "shape": [
+    6144,
+    12288
+  ],
+  "fallback": "Archived Clementine-scale 0.25-degree predictions; nearest containing cell; missing native channels only.",
+  "display": {
+    "FeO": "enhanced monotonic Cividis; 0\u201324 wt%",
+    "TiO2": "uniform Cividis; 0\u201312 wt%",
+    "bivariate": "5 by 5; FeO 8,16,18,20; TiO2 1,3,6,9 wt%; upper bin at equality"
+  },
+  "coverage": {
+    "domain": "Exact spherical area within 65S\u201365N on the current fine grid; descriptive, not validation.",
+    "order": [
+      "unavailable",
+      "original",
+      "modelled",
+      "out-of-training-range"
+    ],
+    "FeO": [
+      0.011853101608286362,
+      0.9654152025544612,
+      0.02273023193617264,
+      1.463901079732714e-06
+    ],
+    "TiO2": [
+      0.0046676756160872555,
+      0.9784646402167,
+      0.016866560571497786,
+      1.1235957148443943e-06
+    ],
+    "joint": [
+      0.013104470728079111,
+      0.9574234587090081,
+      0.029470606661832977,
+      1.463901079732714e-06
+    ]
+  },
+  "generatorSHA256": "3f7ef15a785293ead7ec764ec19154654600e1584b66cab8faf899f396b9801a"
+}
