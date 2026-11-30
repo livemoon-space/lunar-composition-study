@@ -8,8 +8,8 @@
       "SHA256": "b7ba7b6765f51dd11fa54ea433891dc39a66d28c8c4ff3166da636c509818eae"
     },
     "README.md": {
-      "bytes": 4437,
-      "SHA256": "31d16da0b480afe4db8c3495d363bd29cbed15b056d7d9eb7a262b4d09832b4c"
+      "bytes": 4509,
+      "SHA256": "83783795f3a6a6c5f655a5466c280c827801f4bb5241a2314d94e2236386b18c"
     },
     "THIRD_PARTY_NOTICES.md": {
       "bytes": 3594,
@@ -36,16 +36,16 @@
       "SHA256": "0a11fe785209bb40b7887e84ba1c81348384adb04812d86b8f08341742c4024a"
     },
     "docs/APP_DATA_RELEASE_NOTES.md": {
-      "bytes": 1032,
-      "SHA256": "a49ec4afb0e6da3098d8b44beb9bdfeb026f0ad9ecd0c36b3373732a36e6f88f"
+      "bytes": 1196,
+      "SHA256": "5c6533772c0d7d829ea7bb3385af3b2c83bc6bbbf969f554aafbbcdae0059813"
     },
     "docs/REPRODUCIBILITY.md": {
       "bytes": 6978,
       "SHA256": "b2619e62250ec6a7fb62ca08642a029640ae94615d7e711de8df1feaf169f035"
     },
     "docs/TECHNICAL_REPORT.md": {
-      "bytes": 15742,
-      "SHA256": "c4af173f545119527319b0d56dc815c7019d4c45c4d9f84ce83f5e560a1e2349"
+      "bytes": 15916,
+      "SHA256": "8048ec7e86aa9dc9b8784641994f365a603309fbea9e2ad043cafae184cf8791"
     },
     "maps/bivariate-equirectangular.png": {
       "bytes": 7183590,

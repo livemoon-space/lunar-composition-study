@@ -15,3 +15,5 @@ third-party notices are included inside the pack.
 The pack is approximately 208 MB to download and 221 MB installed. Public app
 downloads require both a public repository and a published release. Development
 releases in the private repository remain authenticated GitHub downloads.
+
+Related colour reference: Joshua Stevens, [Bivariate Choropleth Maps: A How-to Guide](https://www.joshuastevens.net/cartography/make-a-bivariate-choropleth-map/).

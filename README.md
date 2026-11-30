@@ -54,4 +54,4 @@ MPLCONFIGDIR=work/matplotlib .venv/bin/python -m unittest discover -s scripts -p
 
 The compact study data and saved results are included. Large source mosaics, app code and binary app-data packs remain outside Git history. [App data downloads](docs/APP_DATA_DOWNLOADS.md) describes the versioned numerical Release assets, local packaging and publication. Rebuilding the latest map images requires the pinned tile product; the original benchmark can be rerun offline from this repository alone.
 
-First-party licensing remains undefined; third-party dataset rights are documented separately. GitHub Pages is not enabled. Release downloads become anonymous when the repository and release are public.
+First-party licensing remains undefined; third-party dataset rights are documented separately. GitHub Pages is not enabled. Published data are available from the [composition-v2 release](https://github.com/livemoon-space/lunar-composition-study/releases/tag/composition-v2).

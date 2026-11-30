@@ -155,5 +155,6 @@ Further scientific work should evaluate matched footprints and registration, mul
 5. Chang'e-6 landing coordinates. [doi:10.34133/space.0301](https://doi.org/10.34133/space.0301).
 6. Nguyen, Cressie & Braverman (2017). Multivariate spatial data fusion. [doi:10.3390/rs9020142](https://doi.org/10.3390/rs9020142).
 7. Roberts et al. (2017). Spatial cross-validation strategy. [doi:10.1111/ecog.02881](https://doi.org/10.1111/ecog.02881).
+8. Joshua Stevens. [Bivariate Choropleth Maps: A How-to Guide](https://www.joshuastevens.net/cartography/make-a-bivariate-choropleth-map/). Related bivariate colour schemes.
 
 Source authors, transformations and rights are detailed in [THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md).
