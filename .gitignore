@@ -3,3 +3,6 @@ work/
 __pycache__/
 *.pyc
 .DS_Store
+
+# Binary app-data downloads are GitHub Release assets.
+*.lmcomp

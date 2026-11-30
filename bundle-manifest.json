@@ -4,16 +4,20 @@
   "scope": "Curated research report, benchmark data and current Atlas 2D map exports",
   "files": {
     ".gitignore": {
-      "bytes": 42,
-      "SHA256": "ae20ace3ed0de68467d743c57c728d9bc3f651b0c72f7ca356f8e05504aaa83d"
+      "bytes": 107,
+      "SHA256": "b7ba7b6765f51dd11fa54ea433891dc39a66d28c8c4ff3166da636c509818eae"
     },
     "README.md": {
-      "bytes": 4310,
-      "SHA256": "69e05fef5cf1e89c94f78dde1dedbc80a60e1745149fc928aa48f048033e1d5b"
+      "bytes": 4399,
+      "SHA256": "46b5372180d0b95bd30d93fa6a39462126985da0b9a0acd0cdcf14319db3c0b2"
     },
     "THIRD_PARTY_NOTICES.md": {
       "bytes": 3636,
       "SHA256": "f77321c8dd67bcab3ee5c849b7459b92b2cdea5bcebba1a9a9b5b40b96c8e8bc"
+    },
+    "data/app-download.json": {
+      "bytes": 605,
+      "SHA256": "6236f1a5ae07e5aac2a84c17363acc0ddf463bb5bd4278241e2d04743a8e78c1"
     },
     "data/native-manifest.json": {
       "bytes": 431857,
@@ -26,6 +30,14 @@
     "data/study.npz": {
       "bytes": 22788727,
       "SHA256": "cd340c5b5a90870948f6edbb5617d6091f763dc2d983b515444a1edf4a24d506"
+    },
+    "docs/APP_DATA_DOWNLOADS.md": {
+      "bytes": 3907,
+      "SHA256": "10aa92b06eb767f15fd5934c902308373ca54164ccfa5ea974ae6d96e21324b2"
+    },
+    "docs/APP_DATA_RELEASE_NOTES.md": {
+      "bytes": 955,
+      "SHA256": "2b870ea989fd808e731eaa995ae97915f9666a298038934999c13404ca653a98"
     },
     "docs/REPRODUCIBILITY.md": {
       "bytes": 6547,
@@ -135,6 +147,14 @@
       "bytes": 14568,
       "SHA256": "3f7ef15a785293ead7ec764ec19154654600e1584b66cab8faf899f396b9801a"
     },
+    "scripts/package_app_data.py": {
+      "bytes": 6062,
+      "SHA256": "a97b60e3334fa92c26275a29456e4da624f10986ac34a74533f1737a4c9750c6"
+    },
+    "scripts/publish_app_data.py": {
+      "bytes": 2550,
+      "SHA256": "34a9c3a8ab925144031f8032faa29669f18c0a3f89c7e6d1a853f22c1c2a4011"
+    },
     "scripts/reproduce_benchmark.py": {
       "bytes": 1386,
       "SHA256": "e070bcd4f04b40067df31bcbbace56146fcd0f4620a889b920147b2e0ed840f5"
@@ -151,5 +171,6 @@
       "bytes": 4899,
       "SHA256": "474bd924550df1a7c3c40d0cebec573516edcee2426a74b3f3e6a776c7b15aa8"
     }
-  }
+  },
+  "appDataVersion": "composition-v1"
 }

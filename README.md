@@ -52,6 +52,6 @@ python3 -m venv .venv
 MPLCONFIGDIR=work/matplotlib .venv/bin/python -m unittest discover -s scripts -p 'test_*.py'
 ```
 
-The compact study data and saved results are included. Large native reflectance mosaics, the 201.6 MB Atlas tile product, the app source and browser prototypes are excluded. Rebuilding the latest map images requires the pinned external tile product; the original benchmark can be rerun offline from this repository alone.
+The compact study data and saved results are included. Large source mosaics, app code and binary app-data packs remain outside Git history. [App data downloads](docs/APP_DATA_DOWNLOADS.md) describes the versioned numerical Release assets, local packaging and publication. Rebuilding the latest map images requires the pinned tile product; the original benchmark can be rerun offline from this repository alone.
 
 This repository remains private. GitHub Pages is not enabled. First-party licensing remains undefined; third-party dataset rights are documented separately.
