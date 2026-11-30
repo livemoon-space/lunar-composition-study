@@ -1,6 +1,6 @@
 # Lunar composition study
 
-**Private research snapshot · 30 October 2026 · preliminary, not peer reviewed**
+**Research snapshot · 30 October 2026 · preliminary, not peer reviewed**
 
 Numerical lunar FeO and TiO₂ maps, their bivariate representation, and an experimental reconstruction of missing source estimates. Contact: [science@livemoon.space](mailto:science@livemoon.space).
 
@@ -54,4 +54,4 @@ MPLCONFIGDIR=work/matplotlib .venv/bin/python -m unittest discover -s scripts -p
 
 The compact study data and saved results are included. Large source mosaics, app code and binary app-data packs remain outside Git history. [App data downloads](docs/APP_DATA_DOWNLOADS.md) describes the versioned numerical Release assets, local packaging and publication. Rebuilding the latest map images requires the pinned tile product; the original benchmark can be rerun offline from this repository alone.
 
-This repository remains private. GitHub Pages is not enabled. First-party licensing remains undefined; third-party dataset rights are documented separately.
+First-party licensing remains undefined; third-party dataset rights are documented separately. GitHub Pages is not enabled. Release downloads become anonymous when the repository and release are public.

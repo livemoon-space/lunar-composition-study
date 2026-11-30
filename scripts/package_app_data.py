@@ -115,6 +115,6 @@ if __name__ == '__main__':
     parser.add_argument('--study', type=Path, required=True)
     parser.add_argument('--notices', type=Path, required=True)
     parser.add_argument('--output', type=Path, required=True)
-    parser.add_argument('--version', default='composition-v1')
+    parser.add_argument('--version', default='composition-v2')
     args = parser.parse_args()
     print(json.dumps(build(args.native, args.study, args.notices, args.output, args.version), indent=2))

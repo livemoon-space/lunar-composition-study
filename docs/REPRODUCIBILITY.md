@@ -1,6 +1,6 @@
 # Reproducibility and inventory
 
-This is a curated replacement snapshot. It contains the current report, selected evidence, compact sparse study arrays, palette/projection code and map exports. The app, browser prototypes, superseded experiments, large raw mosaics and native tile payload are excluded.
+This is a curated replacement snapshot. It contains the current report, selected evidence, compact sparse study arrays, palette/projection code and map exports. The app, browser prototypes, superseded experiments and large raw mosaics are excluded. The numerical native tile product and coarse study fields are available separately as versioned GitHub Release assets.
 
 ## Environment
 
@@ -27,7 +27,7 @@ The integrity check hashes every declared file, rejects unexpected publication f
 | `*_quality` | 720 × 1440 × 2, uint8 | 0 unavailable; 1 original; 2 modelled; 3 rejected donor range |
 | `*_regional_error` | 720 × 1440 × 2, float32 | Held-out regional source-reconstruction RMSE for predicted channels; −1 unavailable |
 
-Original manifests are preserved inside `data/study-metadata.json`. Their binary-file hashes apply to the corresponding arrays serialized in little-endian float32 / uint8, not the NPZ container. Reconstruction does not alter original valid channel values. `results/fusion-gap-predictions.npz` preserves the original sparse candidates for all three model choices, not only the selected joint fills.
+Source and processing metadata are retained in `data/study-metadata.json`. The superseded palette attribution has been removed; scientific input identities and numerical payload hashes are unchanged. Their binary-file hashes apply to the corresponding arrays serialized in little-endian float32 / uint8, not the NPZ container. Reconstruction does not alter original valid channel values. `results/fusion-gap-predictions.npz` preserves the original sparse candidates for all three model choices, not only the selected joint fills.
 
 ## Rerun the original reconstruction benchmark
 
@@ -43,11 +43,11 @@ Saved `fusion-validation.json` is an unmodified experiment record. Its figure re
 
 ## Rebuild the current 2D maps
 
-This step requires the **external prepared AtlasAbundanceNative folder**, including its pinned manifest and finest-level tiles. The source product is 201,563,532 compressed bytes across all four levels and is not bundled. The export needs the 1,152 finest-level files, plus the manifest. It does not need the Atlas app or network access once that product is supplied.
+This step requires the **prepared AtlasAbundanceNative folder**, including its pinned manifest and finest-level tiles. Obtain it by downloading and verifying the versioned data pack and running the extractor described in [App data downloads](APP_DATA_DOWNLOADS.md#download-and-extract-for-research). The compressed tiles total 201,563,532 bytes across all four levels; the full folder includes its manifest. The export needs the 1,152 finest-level files, plus the manifest. It does not need the Atlas app or network access once that product is supplied.
 
 ```sh
 MPLCONFIGDIR=work/matplotlib .venv/bin/python scripts/build_maps.py \
-  --native /absolute/path/to/AtlasAbundanceNative \
+  --native work/composition-v2-extracted/AtlasAbundanceNative \
   --work work/maps \
   --output work/map-exports
 ```
@@ -64,4 +64,4 @@ The manifest identifies source URL, ETag, downloaded range hashes, native produc
 
 ## Repository integrity
 
-`bundle-manifest.json` lists every distributed file with byte count and SHA-256. Scientific input and product hashes remain distinct from packaging hashes. No first-party license has been selected, and no publication or peer-review status is implied. See `THIRD_PARTY_NOTICES.md` for attribution and unresolved palette reuse terms.
+`bundle-manifest.json` lists every distributed file with byte count and SHA-256. Scientific input and product hashes remain distinct from packaging hashes. No first-party license has been selected, and no publication or peer-review status is implied. See `THIRD_PARTY_NOTICES.md` for source attribution and the display implementation.

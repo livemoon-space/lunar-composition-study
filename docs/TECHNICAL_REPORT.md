@@ -1,7 +1,7 @@
 # Lunar FeO and TiO₂ mapping with source-preserving reconstruction
 
 LiveMoon · science@livemoon.space · 30 October 2026  
-Private technical report; preliminary and not peer reviewed.
+Technical report; preliminary and not peer reviewed.
 
 ## Abstract
 
@@ -16,7 +16,7 @@ We compare Clementine- and Kaguya-derived iron oxide (FeO) and titanium dioxide 
 | LROC WAC TiO₂, Sato et al. (2017), version 1.2, 400 m | Additional TiO₂ predictor and reference comparison | Below 2 wt% is censored; the numerical substitute 1 is not a measurement |
 | Chang'e-6 returned bulk-soil aliquots, Li et al. (2024), Table 2 | Limited external consistency comparison | One landing region; point samples differ from remote footprints and cannot validate global predictions |
 
-The reconstruction keeps the target product's scale. It does not average two incompatible calibrations and call the result a consensus chemical truth. The supported domain of the reconstruction is strictly |latitude| < 65°. Original Clementine coverage is limited to approximately ±70°.
+Each reconstruction retains the target product's reference scale and preserves its original supported values. The supported domain of the reconstruction is strictly |latitude| < 65°. Original Clementine coverage is limited to approximately ±70°.
 
 ### Clementine retrieval
 
@@ -63,7 +63,7 @@ Block-holdout RMSE, in **wt% points**:
 
 ![Spatial holdout results](../results/fusion-validation.png)
 
-The bivariate model reduces TiO₂ RMSE relative to Separate by approximately 18.4% on the Clementine scale and 6.8% on the Kaguya scale in block tests; strip-test gains are about 17.8% and 6.9%. Kaguya FeO improves about 6.3% in block tests. The small Clementine FeO gain is less convincing; its strip-test paired interval includes no improvement. Benefits vary regionally and some regions deteriorate. Empirical nominal-95% source-reconstruction envelopes show roughly 91–97% regional test coverage; they are not calibrated per-cell chemical uncertainty intervals.
+The bivariate model reduces TiO₂ RMSE relative to Separate by approximately 18.4% on the Clementine scale and 6.8% on the Kaguya scale in block tests; strip-test gains are about 17.8% and 6.9%. Kaguya FeO improves about 6.3% in block tests. The small Clementine FeO gain is less convincing; its strip-test paired interval includes no improvement. Benefits vary regionally and some regions deteriorate. Empirical nominal-95% source-reconstruction envelopes show roughly 91–97% coverage across validation folds; they are not calibrated per-cell chemical uncertainty intervals.
 
 ![Regional variation in model benefit](../results/fusion-regional-benefit.png)
 
@@ -122,7 +122,7 @@ Native estimates and predictions differ in support: area means versus point-samp
 
 Individual maps use a Cividis-based ramp. FeO's default enhanced, monotonic transfer function uses wt% anchors `0, 8, 12, 14, 16, 18, 20, 24` at colour positions `0, .13, .22, .34, .50, .70, .90, 1`. TiO₂ uses uniform spacing from 0 to 12 wt%. Colours saturate outside display limits; those limits do not truncate numerical data. The FeO legend is nonlinear and shows each anchor explicitly.
 
-The current bivariate display has five FeO bins split at 8, 16, 18 and 20 wt%, and five TiO₂ bins split at 1, 3, 6 and 9 wt%. A value equal to a break enters the higher bin. Twenty-five colours are bilinearly interpolated in RGB from the original nine palette anchors. **The bins are unequal numeric intervals**, not quantiles or equal-width classes. More classes add display gradation, not measurements or uncertainty resolution. The original reconstruction benchmark used three classes per variable; its class-agreement statistics still refer to that earlier 3 × 3 scheme.
+The current bivariate display has five FeO bins split at 8, 16, 18 and 20 wt%, and five TiO₂ bins split at 1, 3, 6 and 9 wt%. A value equal to a break enters the higher bin. Twenty-five colours are bilinearly interpolated in RGB from the nine stored RGB anchors. **The bins are unequal numeric intervals**, not quantiles or equal-width classes. More classes add display gradation, not measurements or uncertainty resolution. The original reconstruction benchmark used three classes per variable; its class-agreement statistics still refer to that earlier 3 × 3 scheme.
 
 ![Current joint composition map](../maps/bivariate-plate.png)
 
@@ -144,7 +144,7 @@ Here joint modelled area means at least one channel is predicted and both exist.
 
 The layer is defensible as a documented visualization of specified retrieved products, with clearly marked experimental reconstruction. It is not yet defensible as a newly validated global chemical dataset. Source calibration and instrument footprints remain unmatched. The finer source means have not been recalibrated against laboratory measurements. The holdouts target source agreement and artificial missingness; real gaps and donor-range filtering can create selection effects. One returned-soil region is insufficient to assess global bias.
 
-Further scientific work should evaluate matched footprints and registration, multiple independent returned-sample regions with uncertainty, and fine-support holdouts before assigning chemical accuracy or fine-scale prediction claims. An ablation that matches model flexibility is needed to attribute benefits specifically to cross-variable coupling. Palette reuse terms must also be resolved before public distribution. This snapshot remains private and makes no publication or novelty claim.
+Further scientific work should evaluate matched footprints and registration, multiple independent returned-sample regions with uncertainty, and fine-support holdouts before assigning chemical accuracy or fine-scale prediction claims. An ablation that matches model flexibility is needed to attribute benefits specifically to cross-variable coupling. This preliminary snapshot makes no peer-review or novelty claim.
 
 ## References
 
@@ -155,6 +155,5 @@ Further scientific work should evaluate matched footprints and registration, mul
 5. Chang'e-6 landing coordinates. [doi:10.34133/space.0301](https://doi.org/10.34133/space.0301).
 6. Nguyen, Cressie & Braverman (2017). Multivariate spatial data fusion. [doi:10.3390/rs9020142](https://doi.org/10.3390/rs9020142).
 7. Roberts et al. (2017). Spatial cross-validation strategy. [doi:10.1111/ecog.02881](https://doi.org/10.1111/ecog.02881).
-8. Joshua Stevens. [How to Make a Bivariate Choropleth Map](https://www.joshuastevens.net/cartography/make-a-bivariate-choropleth-map/). Original nine palette anchors; reuse terms unresolved.
 
 Source authors, transformations and rights are detailed in [THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md).

@@ -8,44 +8,44 @@
       "SHA256": "b7ba7b6765f51dd11fa54ea433891dc39a66d28c8c4ff3166da636c509818eae"
     },
     "README.md": {
-      "bytes": 4399,
-      "SHA256": "46b5372180d0b95bd30d93fa6a39462126985da0b9a0acd0cdcf14319db3c0b2"
+      "bytes": 4437,
+      "SHA256": "31d16da0b480afe4db8c3495d363bd29cbed15b056d7d9eb7a262b4d09832b4c"
     },
     "THIRD_PARTY_NOTICES.md": {
-      "bytes": 3636,
-      "SHA256": "f77321c8dd67bcab3ee5c849b7459b92b2cdea5bcebba1a9a9b5b40b96c8e8bc"
+      "bytes": 3594,
+      "SHA256": "262ffef89d9f92d714e037c0e7b20576e32a061dc3428b4a4a3b87e209ed8b79"
     },
     "data/app-download.json": {
       "bytes": 605,
-      "SHA256": "6236f1a5ae07e5aac2a84c17363acc0ddf463bb5bd4278241e2d04743a8e78c1"
+      "SHA256": "23ae3be074ed95c3db2958f274aaa3e06202fb831c8e3a8ec016a14f757b3523"
     },
     "data/native-manifest.json": {
       "bytes": 431857,
       "SHA256": "a166412ebbf2b5abe111d372892cd18eaeee9cfedab53336e72e83a0bfc4d3f6"
     },
     "data/study-metadata.json": {
-      "bytes": 501435,
-      "SHA256": "cfdda4f87c7c01de68d1f552547dfb4d112da1b79f10e5bbed364b1a2c35a03a"
+      "bytes": 501336,
+      "SHA256": "2ed4783152ef9ef6cb1ceae2f1f1f7b9f57bcb921ad51825d2e96374beb33ebb"
     },
     "data/study.npz": {
       "bytes": 22788727,
       "SHA256": "cd340c5b5a90870948f6edbb5617d6091f763dc2d983b515444a1edf4a24d506"
     },
     "docs/APP_DATA_DOWNLOADS.md": {
-      "bytes": 3907,
-      "SHA256": "10aa92b06eb767f15fd5934c902308373ca54164ccfa5ea974ae6d96e21324b2"
+      "bytes": 5263,
+      "SHA256": "0a11fe785209bb40b7887e84ba1c81348384adb04812d86b8f08341742c4024a"
     },
     "docs/APP_DATA_RELEASE_NOTES.md": {
-      "bytes": 955,
-      "SHA256": "2b870ea989fd808e731eaa995ae97915f9666a298038934999c13404ca653a98"
+      "bytes": 1032,
+      "SHA256": "a49ec4afb0e6da3098d8b44beb9bdfeb026f0ad9ecd0c36b3373732a36e6f88f"
     },
     "docs/REPRODUCIBILITY.md": {
-      "bytes": 6547,
-      "SHA256": "208e8dd685e1ad064442b2edc1d6334908a8cbf84fc898d71cadb9b7a593be08"
+      "bytes": 6978,
+      "SHA256": "b2619e62250ec6a7fb62ca08642a029640ae94615d7e711de8df1feaf169f035"
     },
     "docs/TECHNICAL_REPORT.md": {
-      "bytes": 16057,
-      "SHA256": "965a08faae59d6feccebcce33e9375a72c7953d69604429a64ec0dce900165c2"
+      "bytes": 15742,
+      "SHA256": "c4af173f545119527319b0d56dc815c7019d4c45c4d9f84ce83f5e560a1e2349"
     },
     "maps/bivariate-equirectangular.png": {
       "bytes": 7183590,
@@ -149,7 +149,7 @@
     },
     "scripts/package_app_data.py": {
       "bytes": 6062,
-      "SHA256": "a97b60e3334fa92c26275a29456e4da624f10986ac34a74533f1737a4c9750c6"
+      "SHA256": "3c4076727ed62ea6cde4f5a9c1dcc7876cfb10bd1d679027531a73a4f9d892ef"
     },
     "scripts/publish_app_data.py": {
       "bytes": 2550,
@@ -163,14 +163,22 @@
       "bytes": 2638,
       "SHA256": "835c7903c029941637197c58b08c32007111def4c382714b7dde483087b47796"
     },
+    "scripts/test_app_data.py": {
+      "bytes": 3825,
+      "SHA256": "d384af99086af8aadfab945c17ce8a4a42db31cd512d89d49af1fd1f900889b0"
+    },
     "scripts/test_maps.py": {
       "bytes": 2523,
       "SHA256": "470424c50147838e5018f0d8b4ad27c691cae6d07878131ae16fe0ea5c8c13a3"
+    },
+    "scripts/unpack_app_data.py": {
+      "bytes": 5375,
+      "SHA256": "29127f798cd32be94ed259349a79f8668020cfda26d6fe2f564aeec32972d0e7"
     },
     "scripts/verify_bundle.py": {
       "bytes": 4899,
       "SHA256": "474bd924550df1a7c3c40d0cebec573516edcee2426a74b3f3e6a776c7b15aa8"
     }
   },
-  "appDataVersion": "composition-v1"
+  "appDataVersion": "composition-v2"
 }

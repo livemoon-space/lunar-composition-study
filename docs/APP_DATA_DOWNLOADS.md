@@ -19,12 +19,13 @@ python3 scripts/package_app_data.py \
   --native ../livemoon/frontends/ios/moon-ios-test/MoonIOSTestApp/Resources/AtlasAbundanceNative \
   --study ../livemoon/frontends/ios/moon-ios-test/MoonIOSTestApp/Resources/AtlasAbundance \
   --notices THIRD_PARTY_NOTICES.md \
-  --output work/composition-v1
+  --version composition-v2 \
+  --output work/composition-v2
 ```
 
 The builder checks the manifests pinned by the app, verifies every original file,
 and independently decodes the complete pack before writing its descriptor. Output
-contains `composition-v1.lmcomp`, `CompositionDownload.json` and `SHA256SUMS`.
+contains `composition-v2.lmcomp`, `CompositionDownload.json` and `SHA256SUMS`.
 The binary pack belongs in Release assets and remains outside Git history.
 The descriptor must match the copy shipped in the app. Each corrected pack needs
 a new version, descriptor and app pin; existing assets must remain unchanged.
@@ -38,14 +39,44 @@ rendered palette images and app code are excluded. The app checks the complete
 pack, inventory and original-file hashes before atomic activation. Source means,
 coverage masks and the separate experimental predictions retain their meanings.
 
+## Download and extract for research
+
+The native numerical tiles and coarse study fields are distributed in the Release
+pack. Use the descriptor tracked in `data/app-download.json` to verify it. The
+extractor checks the whole pack, inventory, source manifests and every file hash
+before exposing the extracted directory. It refuses an existing destination and
+changes no numerical samples, masks or colours.
+
+After the repository and release are public:
+
+```sh
+mkdir -p work/downloads
+curl --fail --location --output work/downloads/composition-v2.lmcomp \
+  https://github.com/livemoon-space/lunar-composition-study/releases/download/composition-v2/composition-v2.lmcomp
+python3 scripts/unpack_app_data.py work/downloads/composition-v2.lmcomp \
+  --output work/composition-v2-extracted
+```
+
+During private development, an authorized operator can obtain the same asset
+before running the extractor:
+
+```sh
+gh release download composition-v2 --repo livemoon-space/lunar-composition-study \
+  --pattern composition-v2.lmcomp --dir work/downloads
+```
+
+The extracted `AtlasAbundanceNative` folder can be passed to `scripts/build_maps.py`.
+The `AtlasAbundance` folder retains the optional coarse predictions and their
+quality/error fields. `THIRD_PARTY_NOTICES.md` accompanies both products.
+
 ## Publish
 
-Commit the packaging changes, create an immutable `composition-v1` tag, and push
+Commit the packaging changes, create an immutable `composition-v2` tag, and push
 the commit/tag. The GitHub CLI account needs access to this repository and
 **Contents: read and write**. The app never receives that credential.
 
 ```sh
-python3 scripts/publish_app_data.py work/composition-v1
+python3 scripts/publish_app_data.py work/composition-v2
 ```
 
 This creates a draft. After reviewing its three assets and notices, publish it
@@ -66,8 +97,8 @@ Local acceptance in the app workspace:
 
 ```sh
 bash scripts/run_composition_delivery_tests.sh \
-  build/composition-v1-final/composition-v1.lmcomp \
-  build/composition-v1-final/CompositionDownload.json
+  ../lunar-composition-study/work/composition-v2/composition-v2.lmcomp \
+  ../lunar-composition-study/work/composition-v2/CompositionDownload.json
 ```
 
 Complete a genuine anonymous download after public publication, then verify

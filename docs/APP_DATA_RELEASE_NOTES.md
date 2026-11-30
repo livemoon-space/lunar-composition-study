@@ -1,5 +1,6 @@
-Numerical FeO/TiO2 data for the LiveMoon Atlas, version composition-v1.
+Numerical FeO/TiO2 data for the LiveMoon Atlas, version composition-v2.
 
+This version corrects the embedded attribution and data-availability notice.
 The native Clementine-derived grid, coverage masks and LODs retain their original
 bytes. The separate 0.25-degree experimental reconstruction retains its coarse
 support, masks, limitations and source attribution. This release introduces no
